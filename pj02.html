@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            box-sizing: border-box;
+            margin:0;
+            padding:0;
+        }
+        header .nav-bar{
+            padding: 0%;
+            margin:0;
+            display: flex;
+            justify-content: space-around;
+            
+        }
+        li {
+            margin-top: 5px;
+            
+           
+            list-style-type: none;
+            display: flex;
+            background-color: rgb(44, 199, 210);
+            padding:10px 60px;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            border-radius: 12px;
+            cursor:pointer;
+        }
+        li a{
+            text-decoration: none;
+            color:black;
+        }
+       li:hover{
+          background-color: rgb(107, 109, 111);
+            color:white;
+            transition: color 0.15s, background-color 0.15s;  
+           
+        }
+        main{
+            display: flex;
+            height: 420px;
+        }
+
+        .dropdown-list{
+            flex:1;
+            margin-top: 15px;
+           
+
+            
+        }
+        .dropdown-list div{
+            background: rgb(79, 135, 219);
+            color:#fff;
+           
+            text-align: center;
+            padding:20px 0;
+            border-radius: 0.5rem;
+            margin-bottom: 10px;
+            
+        }
+        .dropdown-list div:hover{
+            background: rgb(129, 48, 204);
+            transition: 0.5s;
+            border-radius: 1rem;
+        }
+        .content{
+            margin-top: 15px;
+            border:1px solid red;
+            flex:3;
+        }
+        footer{
+            background: gray;
+            color:#fff;
+            padding:18px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    
+        <header>
+            <nav class="nav-bar">
+            <li a href="#home">Home</a></li>
+            <li a href="#menu">Menu</a></li>
+            <li a href="#book">Book</a></li>
+            <li a href="#about">About</a></li>
+            </nav>
+        </header>
+        <!--mainbody-->
+        <main>
+         <aside class="dropdown-list">
+          <div>First</div>
+          <div>Second</div>
+          <div>Third</div>
+          <div>Fourth</div>
+           <div>Fifth</div>
+          <div>Six</div>
+         
+         </aside>
+         <article class="content">
+
+         </article>
+        </main>
+   <footer>
+    <p>contact me</p>
+   </footer>
+</body>
+</html>
